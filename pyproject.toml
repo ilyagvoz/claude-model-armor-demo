@@ -1,0 +1,14 @@
+[project]
+name = "claude-model-armor-demo"
+version = "1.0.0"
+description = "Interactive demo: Google Cloud Model Armor + Sensitive Data Protection in front of Claude on Vertex AI"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "google-cloud-modelarmor",
+    "google-cloud-dlp",
+    "anthropic[vertex]",
+    "python-dotenv",
+    "rich",
+]
